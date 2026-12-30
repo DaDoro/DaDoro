@@ -13,7 +13,7 @@
 <br />
 
 <sub>
-[ <a href="https://dadoro.site">dadoro.site</a> ] &nbsp;&nbsp; [ <a href="https://t.me/Da_Doro">telegram</a> ] &nbsp;&nbsp; [ <a href="https://discord.com/users/296180512370982912">discord: dadoro</a> ]
+[ <a href="https://dadoro.site">dadoro.site</a> ] &nbsp;&nbsp; [ <a href="https://t.me/DaDoro">telegram</a> ] &nbsp;&nbsp; [ <a href="https://discord.com/users/296180512370982912">discord: dadoro</a> ]
 </sub>
 
 </div>
